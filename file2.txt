@@ -1,1 +1,2 @@
 These is my file 2 for the Git Course.
+I just made some changes in the File 2 text file.
